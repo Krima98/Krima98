@@ -10,8 +10,8 @@ Programming has been a major focus for me lately, and the knowledge I've gathere
 
 ### Tech Stack
 * **Languages:** JavaScript, TypeScript, C# *(C# primarily for game development)*
-* **Frontend:** React
-* **Backend & DB:** Node.js, Express.js, Prisma and PostgreSQL *(basic routing and setup, still learning all these!)*
+* **Frontend:** React and Next.js
+* **Backend & DB:** Node.js, Express.js, Prisma, PostgreSQL and Java Spring Boot 
 
 ### 3D-Modeling
 * **Software:** Blender
